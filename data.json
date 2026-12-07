@@ -1,6 +1,50 @@
 [
     {
         "department": "과학기술정보통신부",
+        "title": "2027년도 우리의과학연구지원(K-Science)사업 신규과제 제안요구서(RFP) 사전공고",
+        "link": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1284741",
+        "agency": "한국연구재단",
+        "date": "2026.12.04",
+        "appPeriod": "2026.12.04 ~ 2026.12.10",
+        "appBegin": "2026.12.04",
+        "appDue": "2026.12.10",
+        "amount": "0원"
+    },
+    {
+        "department": "과학기술정보통신부",
+        "title": "2027년도 국산양자컴퓨터 그랜드제조챌린지사업",
+        "link": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1284740",
+        "agency": "한국연구재단",
+        "date": "2026.12.04",
+        "appPeriod": "2026.12.04 ~ 2026.12.28",
+        "appBegin": "2026.12.04",
+        "appDue": "2026.12.28",
+        "amount": "42,787백만원"
+    },
+    {
+        "department": "과학기술정보통신부",
+        "title": "2026년 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 재공고(응용 제품 AX R&D)",
+        "link": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1284651",
+        "agency": "정보통신산업진흥원",
+        "date": "2026.12.03",
+        "appPeriod": "2026.12.03 ~ 2026.12.10",
+        "appBegin": "2026.12.03",
+        "appDue": "2026.12.10",
+        "amount": "11,667백만원"
+    },
+    {
+        "department": "과학기술정보통신부",
+        "title": "2027년도 1차 개인기초연구(전문연구요원)(세종과학펠로우십(복귀·유치트랙)) 신규과제 공모",
+        "link": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1284600",
+        "agency": "한국연구재단",
+        "date": "2026.11.05",
+        "appPeriod": "2026.11.25 ~ 2026.12.10",
+        "appBegin": "2026.11.25",
+        "appDue": "2026.12.10",
+        "amount": "130백만원"
+    },
+    {
+        "department": "과학기술정보통신부",
         "title": "2026년 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 재공고(표준모델 AX R&D)",
         "link": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1284238",
         "agency": "정보통신산업진흥원",
